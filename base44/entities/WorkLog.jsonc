@@ -1,0 +1,85 @@
+{
+  "name": "WorkLog",
+  "type": "object",
+  "properties": {
+    "work_date": {
+      "type": "string",
+      "format": "date",
+      "description": "\u4f5c\u696d\u65e5"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "\u4f5c\u696d\u8005\u30e1\u30fc\u30eb"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "\u4f5c\u696d\u8005\u540d"
+    },
+    "department_code": {
+      "type": "string",
+      "description": "\u4f5c\u696d\u8005\u306e\u90e8\u7f72\u30b3\u30fc\u30c9"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "\u9867\u5ba2ID"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "\u9867\u5ba2\u540d"
+    },
+    "project_id": {
+      "type": "string",
+      "description": "\u6848\u4ef6ID"
+    },
+    "project_name": {
+      "type": "string",
+      "description": "\u6848\u4ef6\u540d"
+    },
+    "is_temporary_project": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u4eee\u6848\u4ef6\u30d5\u30e9\u30b0"
+    },
+    "work_category_id": {
+      "type": "string",
+      "description": "\u4f5c\u696d\u533a\u5206ID"
+    },
+    "work_category_name": {
+      "type": "string",
+      "description": "\u4f5c\u696d\u533a\u5206\u540d"
+    },
+    "is_revision": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u4fee\u6b63\u5bfe\u5fdc\u30d5\u30e9\u30b0"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "\u4f5c\u696d\u6642\u9593\uff08\u5206\uff09"
+    },
+    "description": {
+      "type": "string",
+      "description": "\u4f5c\u696d\u8a73\u7d30"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "\u4e0b\u66f8\u304d",
+        "\u63d0\u51fa\u6e08",
+        "\u627f\u8a8d\u6e08"
+      ],
+      "default": "\u4e0b\u66f8\u304d",
+      "description": "\u30b9\u30c6\u30fc\u30bf\u30b9"
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u63d0\u51fa\u65e5\u6642"
+    }
+  },
+  "required": [
+    "work_date",
+    "work_category_id",
+    "duration_minutes"
+  ]
+}

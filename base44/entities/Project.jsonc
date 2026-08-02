@@ -1,0 +1,62 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "project_date": {
+      "type": "string",
+      "format": "date",
+      "description": "\u6848\u4ef6\u65e5\u4ed8\uff08\u5fc5\u9808\uff09"
+    },
+    "project_title": {
+      "type": "string",
+      "description": "\u6848\u4ef6\u540d\uff08\u65e5\u4ed8\u3092\u9664\u304f\uff09"
+    },
+    "name": {
+      "type": "string",
+      "description": "\u6848\u4ef6\u540d\uff08\u975e\u63a8\u5968\u30fb\u5f8c\u65b9\u4e92\u63db\u7528\uff09"
+    },
+    "client_id": {
+      "type": "string",
+      "description": "\u9867\u5ba2ID\uff08Client\u53c2\u7167\uff09"
+    },
+    "client_name": {
+      "type": "string",
+      "description": "\u9867\u5ba2\u540d"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "\u898b\u8fbc\u307f",
+        "\u9032\u884c\u4e2d",
+        "\u53d7\u6ce8",
+        "\u5931\u6ce8",
+        "\u5b8c\u4e86",
+        "\u4eee\u6848\u4ef6"
+      ],
+      "default": "\u898b\u8fbc\u307f",
+      "description": "\u30b9\u30c6\u30fc\u30bf\u30b9"
+    },
+    "owner_user_id": {
+      "type": "string",
+      "description": "\u55b6\u696d\u62c5\u5f53\u8005ID"
+    },
+    "owner_user_name": {
+      "type": "string",
+      "description": "\u55b6\u696d\u62c5\u5f53\u8005\u540d"
+    },
+    "department_code": {
+      "type": "string",
+      "description": "\u90e8\u7f72\u30b3\u30fc\u30c9\uff08sales\u56fa\u5b9a\uff09"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "\u6709\u52b9\u30d5\u30e9\u30b0"
+    }
+  },
+  "required": [
+    "project_date",
+    "project_title",
+    "client_name"
+  ]
+}

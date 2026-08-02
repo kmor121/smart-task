@@ -1,0 +1,58 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "department_code": {
+      "type": "string",
+      "description": "\u6240\u5c5e\u90e8\u7f72\u30b3\u30fc\u30c9"
+    },
+    "app_role": {
+      "type": "string",
+      "enum": [
+        "\u7ba1\u7406\u8005",
+        "\u526f\u7ba1\u7406\u8005",
+        "\u55b6\u696d",
+        "\u4e00\u822c"
+      ],
+      "default": "\u4e00\u822c",
+      "description": "\u30a2\u30d7\u30ea\u6a29\u9650"
+    }
+  },
+  "required": [
+    "department_code"
+  ],
+  "security": {
+    "read": [
+      {
+        "role": "admin",
+        "allow": true
+      },
+      {
+        "role": "manager",
+        "allow": "record.department_code == currentUser.department_code"
+      },
+      {
+        "role": "user",
+        "allow": "record.email == currentUser.email"
+      }
+    ],
+    "create": [
+      {
+        "role": "admin",
+        "allow": true
+      }
+    ],
+    "update": [
+      {
+        "role": "admin",
+        "allow": true
+      }
+    ],
+    "delete": [
+      {
+        "role": "admin",
+        "allow": true
+      }
+    ]
+  }
+}

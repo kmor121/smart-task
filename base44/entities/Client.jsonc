@@ -1,0 +1,22 @@
+{
+  "name": "Client",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "\u9867\u5ba2\u540d"
+    },
+    "code": {
+      "type": "string",
+      "description": "\u9867\u5ba2\u30b3\u30fc\u30c9"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "\u6709\u52b9\u30d5\u30e9\u30b0"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
